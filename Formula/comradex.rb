@@ -5,21 +5,21 @@ class Comradex < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/nicosuave/comradex/releases/download/v0.19.6/comradex-0.19.6-macos-arm64.tar.gz"
-      sha256 "392ab988c7b5c8e9ce03b20b2eaffdf6122c1c7bf221c476c03539a4b3390e9f"
+      url "https://github.com/nicosuave/comradex/releases/download/v0.19.7/comradex-0.19.7-macos-arm64.tar.gz"
+      sha256 "6f6b62ef6b2d5f0c1c4968f1e8a80d4b4d521ede161371fa8b971f95143c1f77"
     else
-      url "https://github.com/nicosuave/comradex/releases/download/v0.19.6/comradex-0.19.6-macos-x86_64.tar.gz"
-      sha256 "fcf49b79aa1359c773ffaf828175fa454254929f44b6d123230ee599f81d85fe"
+      url "https://github.com/nicosuave/comradex/releases/download/v0.19.7/comradex-0.19.7-macos-x86_64.tar.gz"
+      sha256 "b1c793b511c8042a39ceb02eaddfa9b810b5de827366a098e7bc2572bb338899"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/nicosuave/comradex/releases/download/v0.19.6/comradex-0.19.6-linux-arm64.tar.gz"
-      sha256 "0bc73a65989cbe26b2b11cc48d88db483552ed48e1acff8baca3d0d63c947c9c"
+      url "https://github.com/nicosuave/comradex/releases/download/v0.19.7/comradex-0.19.7-linux-arm64.tar.gz"
+      sha256 "13e8a26f00519fa72a9066ba5d187f5219984af1e97cbafef400776d03baede5"
     else
-      url "https://github.com/nicosuave/comradex/releases/download/v0.19.6/comradex-0.19.6-linux-x86_64.tar.gz"
-      sha256 "ea2c1d88df4214a187d6e7d29c8396a14bdc63a6063eec7801fbbe32c20bd0f1"
+      url "https://github.com/nicosuave/comradex/releases/download/v0.19.7/comradex-0.19.7-linux-x86_64.tar.gz"
+      sha256 "1804fb0933653e3e6bf4b3883bd9f7c11215beaf00337eb0c80e3d7dc9bfb10f"
     end
   end
 
