@@ -1,8 +1,8 @@
 cask "comradex-menu" do
-  version "0.20.14"
-  sha256 "a720b0ba62a74f53747241d15733f1f51d36d02bde1b42e1c80c73a88c28b156"
+  version "0.20.15"
+  sha256 "e8b94cdee62d8629badf66f24760ab265c1dbe1299052bec5b62ffa6067aecc1"
 
-  url "https://github.com/nicosuave/comradex/releases/download/v0.20.14/comradex-menu-0.20.14-macos-universal.zip"
+  url "https://github.com/nicosuave/comradex/releases/download/v0.20.15/comradex-menu-0.20.15-macos-universal.zip"
   name "Comradex Menu"
   desc "Menu bar companion for the Comradex account router"
   homepage "https://github.com/nicosuave/comradex"
