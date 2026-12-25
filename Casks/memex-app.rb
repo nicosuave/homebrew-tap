@@ -1,6 +1,6 @@
 cask "memex-app" do
-  version "0.43.1"
-  sha256 "d51d17488e3a52649ecec47cfd2c49ad003c2693792a0854122afba395b6c3b3"
+  version "0.43.2"
+  sha256 "1e12b997cad0739c4943b94c4f988db97d0caeb216e203c0150d324b4b6a64c7"
 
   url "https://github.com/nicosuave/memex/releases/download/v#{version}/memex-app-#{version}-macos-arm64.zip"
   name "Memex"
