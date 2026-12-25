@@ -18,6 +18,14 @@ Sticky, quota-aware account-pool router for native Codex traffic.
 brew install nicosuave/tap/comradex
 ```
 
+### iceblood
+
+Analytical SQL query engine for Apache Iceberg tables.
+
+```bash
+brew install nicosuave/tap/iceblood
+```
+
 ### memex
 
 Moved to Homebrew core. Install with `brew install memex`; existing tap installs
