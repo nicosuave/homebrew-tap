@@ -8,7 +8,7 @@ cask "iceblood-notebook" do
   homepage "https://github.com/nicosuave/iceblood"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
 
   app "Iceblood Notebook.app"
 
