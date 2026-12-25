@@ -47,6 +47,13 @@ jobs:
             [[ "${MACOS_APP_SHA}" =~ ^[0-9a-f]{64}$ ]] || { echo "Invalid app SHA256: ${MACOS_APP_SHA}" >&2; exit 1; }
           fi
 
+          # Added to a release after its other files, once Apple has notarized it.
+          NOTEBOOK_SHA=""
+          if [[ "${FORMULA}" == "iceblood" ]]; then
+            NOTEBOOK_SHA=$(curl -fsSL "${BASE_URL}/iceblood-notebook-${VERSION}-macos-arm64.zip.sha256" 2>/dev/null | awk '{print $1}' || true)
+            [[ -z "${NOTEBOOK_SHA}" || "${NOTEBOOK_SHA}" =~ ^[0-9a-f]{64}$ ]] || { echo "Invalid notebook SHA256: ${NOTEBOOK_SHA}" >&2; exit 1; }
+          fi
+
           echo "SHA256 sums:"
           echo "  macos-arm64: ${MACOS_ARM64_SHA}"
           if [[ -n "${MACOS_X86_SHA}" ]]; then
@@ -121,6 +128,29 @@ jobs:
           CASK
 
             cat Casks/comradex-menu.rb
+          fi
+
+          if [[ -n "${NOTEBOOK_SHA}" ]]; then
+            cat > Casks/iceblood-notebook.rb <<CASK
+          cask "iceblood-notebook" do
+            version "${VERSION}"
+            sha256 "${NOTEBOOK_SHA}"
+
+            url "https://github.com/${REPO}/releases/download/v#{version}/iceblood-notebook-#{version}-macos-arm64.zip"
+            name "Iceblood Notebook"
+            desc "SQL notebook for Apache Iceberg tables"
+            homepage "https://github.com/${REPO}"
+
+            depends_on arch: :arm64
+            depends_on macos: ">= :sequoia"
+
+            app "Iceblood Notebook.app"
+
+            zap trash: "~/.iceblood/notebook.settings"
+          end
+          CASK
+
+            cat Casks/iceblood-notebook.rb
           fi
 
       - name: Commit and push
