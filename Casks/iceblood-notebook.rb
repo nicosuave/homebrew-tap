@@ -1,6 +1,6 @@
 cask "iceblood-notebook" do
-  version "0.1.5"
-  sha256 "139f8f1079c71304ce6d419e4c84a427e56b7386865a66835ef3b799a06c8892"
+  version "0.2.0"
+  sha256 "61441108956d4bc9af6ea4629c0411bcdcd33436409183141852648594b10be5"
 
   url "https://github.com/nicosuave/iceblood/releases/download/v#{version}/iceblood-notebook-#{version}-macos-arm64.zip"
   name "Iceblood Notebook"
