@@ -1,13 +1,13 @@
 class Iceblood < Formula
   desc "Analytical SQL query engine for Apache Iceberg tables"
   homepage "https://iceblood.org"
-  version "0.4.0"
+  version "0.4.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/nicosuave/iceblood/releases/download/v0.4.0/iceblood-0.4.0-macos-arm64.tar.gz"
-      sha256 "6bea7d7adc8b3fe7672c68405b9fd3d6dc6ff33d6098053cad0cd3509888189b"
+      url "https://github.com/nicosuave/iceblood/releases/download/v0.4.1/iceblood-0.4.1-macos-arm64.tar.gz"
+      sha256 "2cf158cc5a432c1481f9ab083f6e6b5d5ae15d9d2aa14a949834f7d2b8de11f6"
     end
     depends_on arch: :arm64
     depends_on macos: :sequoia
@@ -15,11 +15,11 @@ class Iceblood < Formula
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/nicosuave/iceblood/releases/download/v0.4.0/iceblood-0.4.0-linux-arm64.tar.gz"
-      sha256 "02a355b225937d297c41a94c74aa28740c5be0f8cf7339f2c6b37b4ca265a0fc"
+      url "https://github.com/nicosuave/iceblood/releases/download/v0.4.1/iceblood-0.4.1-linux-arm64.tar.gz"
+      sha256 "389f43b4d62bf18a3b055361f860b2e92b050912b7f99c1408704a4e4ac10b6e"
     else
-      url "https://github.com/nicosuave/iceblood/releases/download/v0.4.0/iceblood-0.4.0-linux-x86_64.tar.gz"
-      sha256 "808f7a10730236243eb5e9b24babdba6ae6d44b04321eca555c7b53f752a8d6f"
+      url "https://github.com/nicosuave/iceblood/releases/download/v0.4.1/iceblood-0.4.1-linux-x86_64.tar.gz"
+      sha256 "0483ad68099adab86c2618816097c74b3adcef857b471d69adceefae1eaa07c7"
     end
   end
 
